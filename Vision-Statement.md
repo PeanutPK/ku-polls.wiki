@@ -1,18 +1,18 @@
 # KU Polls Vision and Scope
 
-Author:  James Brucker    
-Revised: 17-8-2024
+Author:  Phiranath Po-Ngern    
+Revised: 20-8-2024
 
 ## Background
 
 KU staff and students often want to conduct polls or surveys
-within KU, or within an organization or group at KU.
+within KUthin an organization or group at KU.
 The polls or surveys provide input for making decisions,
 planning events, learning others' preferences, and feedback
-such an evalution form for an event.
+such as an evaluation form for an event.
 
-The most common poll or survey questions are multiple choice, 
-where the respondant selects a choice from a list of choices.
+The most common poll or survey questions are multiple-choice, 
+where the respondent selects a choice from a list of choices.
 Other common formats are ratings such as 1 to 5, and short answer items.
 
 There are existing applications for this on the Internet,
@@ -21,10 +21,10 @@ have limitations or unwanted features.
 
 SurveyMonkey has even poll question types similar to Google Forms and better formatting,
 but it is a commercial product with limits on free forms, 
-including limit on the number of survey items and number of responses.
+including the limit on the number of survey items and several responses.
 The survey creator can limit the total number of responses,
-IP addresses of allow respondants, or create a password (one password
-used by everyone) to limit respondants, but no way to limit based
+IP addresses of allowed respondents, or create a password (one password
+used by everyone) to limit respondents, but no way to limit based
 on domain or individual identity. 
 
 ### Stakeholders and Their Interests
@@ -33,7 +33,7 @@ on domain or individual identity.
 |:------------|:--------------------------------------------------|
 | Event Organizer | Easy way to get custom user feedback on an event.    |
 | Student Groups  | Query members' preferences or opinions, see ongoing results.  |
-| Poll Respondant | Find and respond to a poll quickly, have my identity protected, see a summary of how others have responded. |
+| Poll Respondent | Find and respond to a poll quickly, have my identity protected, and see a summary of how others have responded. |
 | Event Participant | See how everyone responds to a poll about the event. |
 
 
@@ -65,14 +65,14 @@ Two such products are:
 
 * Google Forms - has several types of survey items including multiple-choice, matrix, short answer, and free-form long answer. The form owner can manually enable/disable collecting responses and limit the scope to a Google organization (only for G-Suite customers).
 
-* Survey Monkey - has several types of survey items and limited poll dates, but free version has many limitations.
+* Survey Monkey - has several types of survey items and limited poll dates, but the free version has many limitations.
 
 ## Main Features
 
-1. Poll or survey questions have multiple choices where the respondant chooses one. Each poll question can have its own specific start and end date (the polling period). If not specified then a poll remains open indefinitely.
+1. Poll or survey questions have multiple choices where the respondent chooses one. Each poll question can have its own specific start and end date (the polling period). If not specified then a poll remains open indefinitely.
 2. Authenticated users can submit a response to any poll question during the polling period.
-3. A user can revisit a poll page to view his/her response, and can change it during the polling period.
-4. No responses or change to a response are allowed after a poll's end date.
+3. A user can revisit a poll page to view his/her response and can change it during the polling period.
+4. No responses or changes to a response are allowed after a poll's end date.
 5. Poll questions are not visible before a poll's starting date.
 6. Anyone can view the results of a poll question at any time after the starting date, but only authorized users can vote for a poll. 
 7. Voting may be restricted to people with a KU login.
@@ -80,10 +80,10 @@ Two such products are:
 
 ## Optional Features For Staged Release
 
-These features will not be in the initial release, but may be added to future releases.
+These features will not be in the initial release but may be added to future releases.
 
-1. Any authorized person can create poll or survey questions with multiple choices and a specified start and end date (the polling period). These date are optional; if not specified then a poll remains open indefinitely.
-2. Other poll item formats, such as linear scale (e.g. 1-5), ability to select multiple responses, or short answer poll questions.
+1. Any authorized person can create poll or survey questions with multiple choices and a specified start and end date (the polling period). These dates are optional; if not specified then a poll remains open indefinitely.
+2. Other poll item formats, such as linear scale (e.g. 1-5), ability to select multiple responses or short answer poll questions.
 3. Use OAuth for authentication as an alternative to username and password.
 
 ## Features Not To Be Implemented
@@ -96,4 +96,5 @@ These features will not be in the initial release, but may be added to future re
 
 ## References
 
-1. [Advantis](https://www.edvantis.com/blog/project-vision-in-software-development/) has good suggestions on creating a vision.
+1. [Advantis](https://www.edvantis.com/blog/project-vision-in-software-development/) has good suggestions for creating a vision.
+2. [ISP Sample Vision](https://github.com/cpske/ISP/blob/master/assignment/ku-polls/sample-vision.md?plain=1#background) for the reference vision in this project.
