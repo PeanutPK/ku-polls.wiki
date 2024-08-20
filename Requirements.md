@@ -1,7 +1,10 @@
 ## Main features
-1. 
-2. 
-3. 
+1. Multiple choices for the surveys.
+2. Available for users within the organization only to submit the response.
+3. Poll status and anonymous responses.
+4. Open and close poll for the poll organizer.
+5. No changes in response after the poll ends.
+6. Anyone can view the result of the poll after the poll is started.
 
 ## Tools/Frameworks
 
