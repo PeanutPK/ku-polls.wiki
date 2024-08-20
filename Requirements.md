@@ -1,9 +1,9 @@
-## Functional requirements
+## Main features
 1. 
 2. 
 3. 
 
-## Non-functional requirements
+## Tools/Frameworks
 
 1. Python 3.11 or higher
 2. Django version 5.1 or higher
