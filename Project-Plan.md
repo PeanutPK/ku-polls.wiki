@@ -64,9 +64,8 @@ Each iteration starts on Monday and ends on Sunday.
 |           | Detail page for each poll question displays the question and a list of choices.|
 |           | Visitor can choose a poll question and submit a "vote" on it. His/her selection is counted toward the total.|
 |           | The poll questions, responses, and vote count are saved in a database.|
-|           | A UML class diagram of the domain model is added to project wiki. |
-|     2     | Apply page styling using CSS. |
-|           | Separate sensitive configuration data from source code.|
+|           | Apply page styling using CSS. |
+|     2     | Separate sensitive configuration data from source code.|
 |           | Each poll may have an end date that is the final date for submitting a choice. |
 |           | Improved Navigation. Can navigate between pages without voting and without using the browser "back" button. |
 |           | Unit tests and code coverage are run automatically when new code is pushed to Github. |
