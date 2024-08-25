@@ -5,7 +5,7 @@
 - Part One: Setup of Django
 - Part Two: Setup database
 - Part Three: HTML views/index 
-= Part Four: forms and results
+- Part Four: forms and results
 - Part Five: Test cases
 - Part Six: styling and CSS
 ## Features
