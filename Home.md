@@ -7,3 +7,7 @@
 ## Iteration Plan
 
 - [[Iteration 1 Plan]]
+
+## Domain Model
+
+- [[Domain Model]]
