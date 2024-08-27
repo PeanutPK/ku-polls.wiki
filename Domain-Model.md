@@ -1,2 +1,2 @@
 ## Iteration 1 Domain Model UML
-![test](https://raw.githubusercontent.com/PeanutPK/ku-polls/main/images/domain_model_iter1.png)
+![Domain Model For Iteration 1](https://raw.githubusercontent.com/PeanutPK/ku-polls/main/images/domain_model_iter1.png)
