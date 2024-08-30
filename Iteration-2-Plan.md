@@ -1,7 +1,8 @@
 ## Goal
 - Add end date to polls and stop user from voting after or before the voting period.
 - Improve navigation page layout for better user experiences.
-- Views can query a poll using methods instead of testing attributes directly. Another objective is to externalize data for security and portability.
+- Views can query a poll using methods instead of testing attributes directly. 
+- Another objective is to externalize data for security and portability.
 
 ## Milestone
 - Have a functional end poll date.
