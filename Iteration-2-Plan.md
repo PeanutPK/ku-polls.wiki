@@ -6,7 +6,7 @@
 
 ## Milestone
 - Have a functional end poll date.
-- Improved navigation by redirecting the user to index page when user.
+- Improved navigation by redirecting the user to the index page when the user goes to not allowed pages.
 
 ## Features
 - Question class has a working ending vote date with `end_date` attribute.
