@@ -5,7 +5,7 @@
 - Another objective is to externalize data for security and portability.
 
 ## Milestone
-- Have a functional end poll date.
+- Have a functional end poll date with three test cases.
 - Improved navigation by redirecting the user to the index page when the user goes to not allowed pages.
 
 ## Features
