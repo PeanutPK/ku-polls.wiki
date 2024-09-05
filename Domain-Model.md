@@ -8,3 +8,8 @@
 ## Iteration 3 Domain Model UML
 ![Domain Model For Iteration 3](https://raw.githubusercontent.com/PeanutPK/ku-polls/main/images/domain_model_iter3.png)
 - add a login for visitors and votes for authenticated user
+```py
+    def votes(choice: Choice) -> int:
+        """Return the total number of votes for a choice."""
+        return Vote.objects.all().count()
+```
