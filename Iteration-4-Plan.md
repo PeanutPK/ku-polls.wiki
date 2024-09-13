@@ -1,6 +1,6 @@
 ## Goal
 1. All published polls are listed on the index page.
-2. Create a Github Action to automatically run unit tests.
+2. Create a Github Action to run unit tests automatically.
 3. Include a status badge in README.md after the title line.
 4. Review and Clean-up documents.
 
